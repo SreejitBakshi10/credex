@@ -1,0 +1,11 @@
+# GTM
+
+The exact target user is a technical founder, head of engineering, or first finance hire at a seed to Series B startup with 8 to 80 employees and at least five people using paid AI tools. They are large enough to have duplicate seats and API bills, but not large enough to have a mature procurement team. The strongest early wedge is the person who just saw a surprisingly large Cursor, Claude, OpenAI, or ChatGPT invoice and suspects the team is paying for overlapping capability.
+
+Right before they want this tool, they are searching or scrolling through things like "Cursor Business vs Copilot cost", "Claude Team minimum seats", "OpenAI API bill too high", "how much should startups spend on AI tools", or complaint threads about coding-agent costs. They hang out in specific places: Hacker News launch and cost threads, r/startups, r/SaaS, r/LocalLLaMA cost discussions, Indie Hackers, SaaSBOOMi Slack, RevOps Co-op, the Latent Space Discord, AI Engineer World's Discord, and X lists around AI founders, devtools founders, and fractional CFOs.
+
+The first 100 users with $0 paid budget should come from distribution that already has cost pain. Day 1: publish a teardown thread with three anonymous sample audits: a two-founder team overpaying for team seats, a ten-dev team using both Cursor and Copilot, and an API-heavy startup missing caching or batch routing. Day 2: answer five recent HN or Reddit threads about AI tool costs with a useful mini-audit, not a drive-by link. Day 3: DM 40 devtools founders and fractional CFOs with a specific offer: "send me your anonymized AI stack and I'll show you the savings math." Day 4: ship a public benchmark post: "AI spend per developer by team size." Day 5: ask every completed audit user to share the public report URL with one founder friend.
+
+The unfair distribution channel is Credex's supply-side knowledge. Credex knows which vendors and credit pools are actually discounted this month, while generic calculators only know retail pricing. That lets Credex publish unusually specific teardown content and follow up with a credible savings path.
+
+Week-1 traction works if 150 visitors run 45 audits, 15 capture email, 5 show more than $500/month in savings, and 2 book Credex calls. Below 20% audit completion, the form is too heavy. Below 20% email capture after result, the report is not valuable enough.
